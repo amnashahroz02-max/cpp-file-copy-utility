@@ -1,0 +1,2 @@
+This is an example text.
+It will be copied to another file.
